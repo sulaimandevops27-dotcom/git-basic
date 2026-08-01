@@ -1,0 +1,273 @@
+# Git Commands Notes
+
+## 1. Create Folder
+
+```bash
+mkdir folder-name
+```
+
+Example:
+
+```bash
+mkdir git-basic
+```
+
+---
+
+## 2. Go Inside Folder
+
+```bash
+cd folder-name
+```
+
+Example:
+
+```bash
+cd git-basic
+```
+
+---
+
+## 3. Create File
+
+```bash
+touch filename
+```
+
+Example:
+
+```bash
+touch t1
+touch index.html
+```
+
+---
+
+## 4. Initialize Git
+
+```bash
+git init
+```
+
+Purpose:
+
+* Git start monitoring this folder.
+* It creates hidden `.git` folder.
+
+---
+
+## 5. Check Git Status
+
+```bash
+git status
+```
+
+It shows:
+
+* Current branch
+* Tracked files
+* Untracked files
+* Staged files
+* Working tree status
+
+---
+
+## 6. Add One File
+
+```bash
+git add filename
+```
+
+Example:
+
+```bash
+git add t1
+```
+
+---
+
+## 7. Add All Files
+
+```bash
+git add .
+```
+
+`.` means add all changed files to staging area.
+
+---
+
+## 8. Commit
+
+```bash
+git commit -m "First commit"
+```
+
+`-m` means commit message.
+
+Example:
+
+```bash
+git commit -m "Added login page"
+```
+
+---
+
+## 9. Check Branch
+
+```bash
+git branch
+```
+
+---
+
+## 10. Create New Branch
+
+```bash
+git checkout -b test
+```
+
+---
+
+## 11. Switch Branch
+
+```bash
+git checkout master
+```
+
+or
+
+```bash
+git checkout main
+```
+
+---
+
+## 12. Add GitHub Repository
+
+```bash
+git remote add origin REPOSITORY_URL
+```
+
+Example:
+
+```bash
+git remote add origin https://github.com/username/repository.git
+```
+
+---
+
+## 13. Check Remote
+
+```bash
+git remote -v
+```
+
+---
+
+## 14. Remove Wrong Remote
+
+```bash
+git remote remove origin
+```
+
+---
+
+## 15. Push Code First Time
+
+```bash
+git push -u origin master
+```
+
+or
+
+```bash
+git push -u origin main
+```
+
+`-u` sets upstream so next time you can use only:
+
+```bash
+git push
+```
+
+---
+
+## 16. Push Again
+
+```bash
+git push
+```
+
+---
+
+## 17. Download Remote Changes Only
+
+```bash
+git fetch
+```
+
+Meaning:
+
+* Download latest changes.
+* Do not update your project.
+
+---
+
+## 18. Download + Update Project
+
+```bash
+git pull
+```
+
+Meaning:
+
+* Download latest changes.
+* Update your local project.
+
+---
+
+## 19. Pull When Histories Are Different
+
+```bash
+git pull origin master --allow-unrelated-histories
+```
+
+Use when local repository and GitHub repository have different commit histories (for example, GitHub repository already has a README.md).
+
+---
+
+# Git Workflow
+
+```text
+Create Folder
+      ↓
+cd Folder
+      ↓
+Create Files
+      ↓
+git init
+      ↓
+git status
+      ↓
+git add .
+      ↓
+git commit -m "First commit"
+      ↓
+git remote add origin URL
+      ↓
+git push -u origin master
+```
+
+# Easy Remember
+
+* `git init` → Start Git.
+* `git status` → Check project status.
+* `git add` → Send files to staging.
+* `git commit` → Save snapshot.
+* `git branch` → Show branches.
+* `git checkout` → Switch branch.
+* `git remote add origin` → Connect GitHub.
+* `git push` → Upload code to GitHub.
+* `git fetch` → Download only.
+* `git pull` → Download + Update project.
+
