@@ -1,0 +1,21 @@
+mkdir project
+
+cd project
+
+touch file1
+
+git init
+
+git status
+
+git add .
+
+git status
+
+git commit -m "First commit"
+
+git status
+
+git remote add origin URL
+
+git push -u origin master
